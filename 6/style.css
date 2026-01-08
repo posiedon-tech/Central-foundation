@@ -1,0 +1,183 @@
+*{
+    z-index: 1;
+    font-family: "Open Sans", sans-serif;
+}
+
+body{
+    background-color: #002554;
+}
+
+.topbar{
+    background: #ffffff;
+    background: linear-gradient(109deg, rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, 0) 28%, rgba(255, 255, 255, 0) 34%, rgba(0, 0, 0, 1) 100%);
+    height: 820px;
+    width: 1530px;
+    padding: 0px;
+    position: relative;
+    right: 10px;
+    bottom: 10px;
+    z-index: 2;
+}
+
+.vid{
+    padding: 0px;
+    position: absolute;
+    top: -500px;
+    z-index: 1;
+    right: 0px;
+}
+
+.logo{
+    padding-left : 60px;
+    position: relative;
+    bottom: 80px;
+}
+
+.CFGS{
+    position: relative;
+    bottom: 130px;
+    left: 70px;
+}
+
+.Search{
+    position: relative;
+   left: 830px;
+   margin-bottom: 200px;
+   width: 20px;
+   padding: 300;
+   top: 40px;
+}
+
+.Translate{
+     position: relative;
+   left: 880px;
+   margin-bottom: 200px;
+   width: 20px;
+   padding: 300;
+   top: 40px;
+}
+
+nav {
+  position: sticky; 
+  margin-left: 500px;
+  width: 1000px;
+  bottom: 630px;
+  background: transparent; /* starts transparent */
+  transition: background 0.3s ease;
+  padding: 15px 30px;
+  z-index: 1000;
+  font-size: small;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  margin-left: 30px;
+}
+
+nav a:hover {
+  color: #c8b273;
+}
+
+/* navspace links */
+.navspace {
+  margin-top: 10px;   
+  background: transparent; /* starts transparent */
+  transition: background 0.3s ease;    
+}
+
+.navspace a {
+  margin-left: 200px;
+}
+
+nav.scrolled {
+  background: rgba(0, 0, 0, 0.53);
+}
+
+.yellow{
+    color: #c8b273;
+    font-weight: 700;
+}
+
+.h11{
+    font-size: 35px;
+    position: relative;
+    bottom: 350px;
+    left: 100px;
+}
+
+.noyellow{
+    color: #ffffff;
+    font-weight: 100;
+    position: relative;
+    bottom: 90px;
+}
+
+.bt{
+    position: fixed;
+    bottom: 0px;
+    left: -3px;
+}
+
+.headm{
+  position: relative;
+  bottom: 470px;
+  width: 37%;
+  left: 60px;
+}
+
+.stud{
+  position: relative;
+  bottom: 200px;
+  width: 43%;
+  left: 250px;
+}
+
+.word{
+  position: absolute;
+  color: white;
+  width: 790px;
+  top: 1500px;
+  left: 50px;
+  font-size: 0;
+}
+
+.word1{
+  font-size: 40px;
+  font-weight: 300;
+}
+
+.word2{
+  font-size: 21px;
+  font-weight: 300;
+}
+
+.results{
+  background-color: #dcdcdc;
+  width: 1500px;
+  height: 700px;
+}
+
+.resultes{
+  width: 95%;
+  position: relative;
+  left: 30px;
+  top: 60px;
+}
+
+.connect{
+  background-color: #eaeaea;
+  width: 1500px;
+  height: 1000px;
+}
+
+.connectes{
+  width: 1300px;
+  position: relative;
+  top: 50px;
+  left: 100px;
+}
+
+.btm{
+  width: 1500px;
+}
